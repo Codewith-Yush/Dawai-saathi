@@ -1,0 +1,30 @@
+# NOTE: Starter list of Narrow-Therapeutic-Index (NTI) drugs — REQUIRES PHARMACIST REVIEW.
+# Rule S3: Products containing any salt below (single or combination) must NEVER show
+# alternatives, savings, comparison prices, or a compare verdict.
+# Propose additions to the project owner before modifying; do not add silently.
+
+nti_salts:
+  - levothyroxine
+  - warfarin
+  - digoxin
+  - phenytoin
+  - carbamazepine
+  - valproate
+  - sodium valproate
+  - valproic acid
+  - lithium
+  - lithium carbonate
+  - theophylline
+  - aminophylline
+  - cyclosporine
+  - ciclosporin
+  - tacrolimus
+  - sirolimus
+  - everolimus
+  - phenobarbital
+  - primidone
+  - methotrexate
+
+message:
+  en: "Do not switch brands without asking your doctor/pharmacist."
+  hi: "डॉक्टर या फार्मासिस्ट से पूछे बिना ब्रांड न बदलें।"

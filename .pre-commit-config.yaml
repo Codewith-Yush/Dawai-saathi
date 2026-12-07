@@ -1,0 +1,18 @@
+repos:
+  - repo: local
+    hooks:
+      - id: dawai-saathi-privacy-and-secrets
+        name: Block data/images photos & scan for secrets
+        entry: python scripts/precommit_checks.py
+        language: system
+        pass_filenames: true
+      - id: ruff-check
+        name: Ruff lint
+        entry: python -m ruff check
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: Ruff format check
+        entry: python -m ruff format --check
+        language: system
+        types: [python]

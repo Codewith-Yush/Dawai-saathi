@@ -1,0 +1,2 @@
+# Core runtime dependencies (pinned as phases are implemented)
+PyYAML==6.0.2

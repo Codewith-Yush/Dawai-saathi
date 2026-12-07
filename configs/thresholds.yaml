@@ -1,0 +1,18 @@
+# Thresholds configuration for Dawai Saathi.
+# Values below are initial Phase 0 defaults and MUST be calibrated on validation data
+# in Phase 2 (preprocessing/OCR) and Phase 3 (matching) with justification logged.
+
+image:
+  max_side_px: 1600
+  max_upload_mb: 10
+  min_blur_laplacian_var: 100.0  # Calibrate in Phase 2
+
+ocr:
+  min_line_confidence: 0.60  # Calibrate in Phase 2/3
+
+matching:
+  sure_score_threshold: 0.85  # Below this -> "Not sure" (Rule S4); calibrate in Phase 3
+  top_k: 3
+
+llm:
+  enabled: false  # Rule S7: OFF by default

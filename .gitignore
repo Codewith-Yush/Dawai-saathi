@@ -1,0 +1,40 @@
+# Environments & dependencies
+.venv/
+venv/
+env/
+node_modules/
+app/dist/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets & MCP configs
+.env
+.env.*
+!.env.example
+*mcp_config*.json
+.gemini/
+
+# Real user/prescription images (privacy: never commit)
+data/images/*
+!data/images/.gitkeep
+
+# Large raw datasets (keep MANIFEST.json and .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/MANIFEST.json
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
