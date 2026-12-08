@@ -12,7 +12,7 @@ Every safety rule (`S1`–`S11`) must map to at least one automated backend test
 | S5 | Missing DB facts: show "Information not available" / "जानकारी उपलब्ध नहीं है" | `planned (Phase 5/6)` | `planned (Phase 7B)` | Planned |
 | S6 | Every results screen shows doctor/pharmacist disclaimer in English and Hindi | `planned (Phase 6)` | `planned (Phase 7B)` | Planned |
 | S7 | Optional LLM (OFF by default) only rephrases retrieved DB facts; template fallback | `planned (Phase 5)` | `N/A` | Planned |
-| S8 | No interaction record != safe; show caveat, checked count, and unchecked list | `planned (Phase 5/6)` | `planned (Phase 7B)` | Planned |
+| S8 | No interaction record != safe; show coverage caveat ("No interaction found in our database. This does not guarantee there is none, and our data does not cover every medicine group."), checked count, and unchecked list (salts absent from DDInter go to could-not-check) | `planned (Phase 5/6)` | `planned (Phase 7B)` | Planned |
 | S9 | Scope is printed prescriptions & strips/boxes; handwriting labeled experimental | `planned (Phase 2/6)` | `planned (Phase 7B)` | Planned |
 | S10 | Every price shows source, "as of" date, and pharmacy price caveat | `planned (Phase 4/6)` | `planned (Phase 7B)` | Planned |
 | S11 | Never say switch is safe/recommended; composition-only comparison + bilingual ask-doctor footer; no verdict for NTI | `planned (Phase 4)` | `planned (Phase 7B)` | Planned |

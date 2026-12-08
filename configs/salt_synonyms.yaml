@@ -1,0 +1,92 @@
+# Explicit, reviewed salt-name & salt-form synonym mappings.
+# Default is STRICT: salt_form (hydrochloride, sodium, potassium, etc.) is kept
+# as a separate attribute and NOT stripped or equated unless explicitly listed here.
+
+base_salt_synonyms:
+  # Spelling / INN vs BAN / USAN variants
+  amoxycillin: amoxicillin
+  paracetamol: acetaminophen
+  salbutamol: albuterol
+  frusemide: furosemide
+  ciclosporin: cyclosporine
+  lignocaine: lidocaine
+  adrenaline: epinephrine
+  noradrenaline: norepinephrine
+  chlorpheniramine: chlorphenamine
+  cephadroxil: cefadroxil
+  cephalexin: cefalexin
+  cephradine: cefradine
+  ceftriaxone: ceftriaxone
+  cholecalciferol: vitamin d3
+  ergocalciferol: vitamin d2
+  cyanocobalamin: vitamin b12
+  mecobalamin: methylcobalamin
+  nicotinamide: niacinamide
+  riboflavine: riboflavin
+  thiamine: vitamin b1
+  pyridoxine: vitamin b6
+  ascorbic acid: vitamin c
+  folic acid: folate
+  acetylsalicylic acid: aspirin
+  levocetrizine: levocetirizine
+  cetrizine: cetirizine
+  pantaprazole: pantoprazole
+  rabiprazole: rabeprazole
+  azithromycine: azithromycin
+  metformine: metformin
+  atorvastatine: atorvastatin
+  rosuvastatine: rosuvastatin
+  amlodipine: amlodipine
+  telmisartan: telmisartan
+  clavulanic acid: clavulanate
+  clavulanate: clavulanate
+
+# Explicit salt-form synonyms (reviewed only; e.g., hcl -> hydrochloride)
+salt_form_synonyms:
+  hcl: hydrochloride
+  hydrochloride: hydrochloride
+  dihydrate: dihydrate
+  trihydrate: trihydrate
+  monohydrate: monohydrate
+  anhydrous: anhydrous
+  na: sodium
+  sodium: sodium
+  k: potassium
+  potassium: potassium
+  ca: calcium
+  calcium: calcium
+  mg: magnesium
+  magnesium: magnesium
+  maleate: maleate
+  tartrate: tartrate
+  bitartrate: bitartrate
+  fumarate: fumarate
+  succinate: succinate
+  besylate: besilate
+  besilate: besilate
+  mesylate: mesilate
+  mesilate: mesilate
+  tosylate: tosilate
+  tosilate: tosilate
+  acetate: acetate
+  citrate: citrate
+  phosphate: phosphate
+  sulfate: sulfate
+  sulphate: sulfate
+  nitrate: nitrate
+  bromide: bromide
+  chloride: chloride
+  gluconate: gluconate
+  lactate: lactate
+  palmitate: palmitate
+  stearate: stearate
+  propionate: propionate
+  dipropionate: dipropionate
+  valerate: valerate
+  furoate: furoate
+  acetonide: acetonide
+  pamoate: pamoate
+  oxalate: oxalate
+  benzoate: benzoate
+  bromhydrate: hydrobromide
+  hydrobromide: hydrobromide

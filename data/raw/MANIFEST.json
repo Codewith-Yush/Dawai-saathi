@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-08T11:47:42.076719+00:00",
+  "raw_dir": "data/raw",
+  "files": [
+    {
+      "source": "nppa",
+      "path": "nppa/All Drugs Ceiling Prices.csv",
+      "sha256": "3584d393e8085cdbce831fffb0ea7fb13aca8daa9e625a6a0ebd7480aa91f3db",
+      "size_bytes": 89275,
+      "row_count": 915,
+      "as_of_date": "2026-12-08"
+    },
+    {
+      "source": "pmbjp",
+      "path": "pmbjp/Product List.csv",
+      "sha256": "7920423e0bb589b3ba34a4e81256da2f80dba7eb9f966b6ea91c96ecc1e2a2bd",
+      "size_bytes": 206774,
+      "row_count": 2453,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "kaggle_az",
+      "path": "kaggle/A_Z_medicines_dataset_of_India.csv",
+      "sha256": "f89c1cdea39c615151201f15a99082e83c1aac0cd41a742d0f0c3a511c87a2d7",
+      "size_bytes": 32061801,
+      "row_count": 253973,
+      "as_of_date": "2022-11"
+    },
+    {
+      "source": "kaggle_uses",
+      "path": "kaggle/medicine_dataset.csv",
+      "sha256": "d4eafe39da664bd96b66930b8630be697b4cc9fa0d03638d523f5d84343b5ae1",
+      "size_bytes": 89406712,
+      "row_count": 248218,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "ddinter",
+      "path": "ddinter/ddinter_downloads_code_A.csv",
+      "sha256": "a22ca451d2b755ca2331886f7e00540c86f555f9f55704a59a19c691251f52e0",
+      "size_bytes": 3343434,
+      "row_count": 56367,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "ddinter",
+      "path": "ddinter/ddinter_downloads_code_B.csv",
+      "sha256": "76de5115a55587f0e822e1096b684fd3ddde058fbefcbb19896df58820ace130",
+      "size_bytes": 867726,
+      "row_count": 15140,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "ddinter",
+      "path": "ddinter/ddinter_downloads_code_D.csv",
+      "sha256": "c0627ec39965dbe27829e4934cd20d71eb079f4e373287678737bba9423a306a",
+      "size_bytes": 1520704,
+      "row_count": 25681,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "ddinter",
+      "path": "ddinter/ddinter_downloads_code_H.csv",
+      "sha256": "f0f925f0ba1ee68c4668d3e7a6732719b34623b22a0f5d017f9090e59f63c88e",
+      "size_bytes": 705088,
+      "row_count": 11727,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "ddinter",
+      "path": "ddinter/ddinter_downloads_code_L copy.csv",
+      "sha256": "f54f4486cc00344f8c86508c31c2ca3fad6d1d37ec3af5bcf609b4bbda5507ef",
+      "size_bytes": 3885702,
+      "row_count": 65389,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "ddinter",
+      "path": "ddinter/ddinter_downloads_code_P.csv",
+      "sha256": "83f8c0edb20d09ef29b8500b48f9623e208379525688ade9e70a7df2d8749d55",
+      "size_bytes": 317460,
+      "row_count": 5492,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "ddinter",
+      "path": "ddinter/ddinter_downloads_code_R.csv",
+      "sha256": "1c39c3d4a6e41659b7a988538d7f363867592abc6f41a815de8746f6e2150574",
+      "size_bytes": 1793766,
+      "row_count": 30563,
+      "as_of_date": "unknown"
+    },
+    {
+      "source": "ddinter",
+      "path": "ddinter/ddinter_downloads_code_V.csv",
+      "sha256": "353973fb300453946aea95733e8fb52338e4b59426d2ce6ca318363d4f84f10a",
+      "size_bytes": 700777,
+      "row_count": 12024,
+      "as_of_date": "unknown"
+    }
+  ]
+}

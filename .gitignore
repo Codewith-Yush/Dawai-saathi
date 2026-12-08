@@ -36,5 +36,6 @@ data/processed/*
 
 # Logs & OS files
 *.log
+*.db
 .DS_Store
 Thumbs.db

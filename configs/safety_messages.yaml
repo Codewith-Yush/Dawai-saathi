@@ -1,0 +1,41 @@
+# Canonical bilingual safety messages & About disclosures (Rules S3, S5, S6, S8, S10, S11).
+
+s3_nti_warning:
+  en: "Do not switch brands without asking your doctor/pharmacist."
+  hi: "डॉक्टर या फार्मासिस्ट से पूछे बिना ब्रांड न बदलें।"
+
+s5_missing_fact:
+  en: "Information not available"
+  hi: "जानकारी उपलब्ध नहीं है"
+
+s6_disclaimer:
+  en: "This is not a replacement for a doctor's or pharmacist's advice."
+  hi: "यह डॉक्टर या फार्मासिस्ट की सलाह का विकल्प नहीं है।"
+
+s8_no_interaction_found:
+  en: "No interaction found in our database. This does not guarantee there is none, and our data does not cover every medicine group."
+  hi: "हमारे डेटाबेस में कोई इंटरैक्शन नहीं मिला। इसका मतलब यह नहीं है कि कोई जोखिम नहीं है, और हमारा डेटा हर दवा समूह को कवर नहीं करता।"
+
+s10_price_caveat:
+  en: "Prices may differ at your pharmacy."
+  hi: "आपकी फ़ार्मेसी में कीमतें अलग हो सकती हैं।"
+
+s11_compare_footer:
+  en: "Ask your doctor or pharmacist before changing medicines."
+  hi: "दवा बदलने से पहले अपने डॉक्टर या फार्मासिस्ट से पूछें।"
+
+about_data_coverage:
+  en: >
+    Medicine prices and compositions are sourced from NPPA (Pharma Sahi Daam),
+    PMBJP (Jan Aushadhi), and public Indian brand catalogs. Drug-drug interaction
+    checks use DDInter ATC groups A, B, D, H, L, P, R, and V (160,235 unique pairs
+    covering 1,939 drugs); ATC groups C (cardiovascular), G (genitourinary),
+    J (anti-infectives), M (musculoskeletal), N (nervous system), and S (sensory)
+    are not available for download from DDInter, so interactions in those groups
+    are incomplete. Any salt not present in DDInter is reported under "Could not check".
+  hi: >
+    दवाओं की कीमतें और संरचना NPPA (फार्मा सही दाम), PMBJP (जन औषधि) और सार्वजनिक
+    भारतीय ब्रांड डेटा से ली गई हैं। दवा-दवा इंटरैक्शन जांच DDInter के ATC समूह A, B, D, H,
+    L, P, R और V (1,939 दवाओं के 160,235 जोड़े) पर आधारित है; समूह C, G, J, M, N और S
+    DDInter से डाउनलोड के लिए उपलब्ध नहीं हैं, इसलिए इन समूहों की जानकारी अधूरी है।
+    जो सॉल्ट DDInter में नहीं हैं उन्हें "जांच नहीं हो सकी" सूची में दिखाया जाता है।

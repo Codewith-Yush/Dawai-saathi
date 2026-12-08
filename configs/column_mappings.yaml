@@ -1,0 +1,85 @@
+# Source-agnostic column mappings and ingestion metadata for Phase 1.
+# Swap files, rename columns, or update as_of_date here without changing Python code.
+
+sources:
+  nppa:
+    description: "NPPA All Drugs Ceiling Prices (Pharma Sahi Daam)"
+    glob: "nppa/*.csv"
+    format: "nppa_banner_csv"
+    encoding: "utf-8-sig"
+    header_row_index: 4
+    date_row_index: 2
+    date_format: "%d/%m/%Y"
+    price_basis: "ceiling_ex_tax"
+    is_fallback: false
+    granularity: "molecule"
+    columns:
+      sl_no: " SL No"
+      nlem_version: " NLEM Version"
+      formulation: " Formulation"
+      dosage_strength: " Dosage & Strength"
+      so_number: " SO Number"
+      so_date: " SO Date"
+      ceiling_price: " Ceiling Price ( Excluding Taxes) (Rs.)(Per Unit)"
+
+  pmbjp:
+    description: "PMBJP Jan Aushadhi Product List"
+    glob: "pmbjp/*.csv"
+    format: "pmbjp_wrapped_csv"
+    encoding: "utf-8-sig"
+    # Set to the real portal download date provided by the user (YYYY-MM-DD or "unknown")
+    as_of_date: "unknown"
+    price_basis: "mrp_incl_tax"
+    is_fallback: false
+    granularity: "generic_sku"
+    columns:
+      sr_no: "Sr. No."
+      drug_code: "Drug Code"
+      generic_name: "Generic Name"
+      unit_size: "Unit Size"
+      mrp: "MRP (in Rs.)"
+
+  kaggle_az:
+    description: "Kaggle A-Z Medicines Dataset of India"
+    glob: "kaggle/A_Z_medicines_dataset_of_India.csv"
+    format: "csv"
+    encoding: "utf-8-sig"
+    as_of_date: "2022-11"
+    price_basis: "mrp_incl_tax"
+    is_fallback: true
+    granularity: "brand"
+    columns:
+      id: "id"
+      name: "name"
+      price: "price(₹)"
+      is_discontinued: "Is_discontinued"
+      manufacturer: "manufacturer_name"
+      type: "type"
+      pack_size: "pack_size_label"
+      composition_1: "short_composition1"
+      composition_2: "short_composition2"
+
+  kaggle_uses:
+    description: "Kaggle 250k Medicines Usage, Side Effects and Substitutes (optional; substitutes ignored)"
+    glob: "kaggle/medicine_dataset.csv"
+    format: "csv"
+    encoding: "utf-8-sig"
+    optional: true
+    as_of_date: "2023-03-23"
+    columns:
+      name: "name"
+      uses: "use0"
+      side_effects: "sideEffect0"
+
+  ddinter:
+    description: "DDInter Drug-Drug Interactions (ATC groups A, B, D, H, L, P, R, V)"
+    glob: "ddinter/*.csv"
+    format: "csv"
+    encoding: "utf-8-sig"
+    as_of_date: "2020-09-04"
+    columns:
+      id_a: "DDInterID_A"
+      drug_a: "Drug_A"
+      id_b: "DDInterID_B"
+      drug_b: "Drug_B"
+      level: "Level"
